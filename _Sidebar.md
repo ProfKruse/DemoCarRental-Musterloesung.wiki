@@ -17,7 +17,7 @@
 ### [Phasen](https://github.com/)
 ### [Rollen](https://github.com/)
 ### [Product-Backlog](https://github.com/)
-### [Sprintplanung (Anzahl, Sprint-Backlog)](https://github.com/)
+### [Sprintplanung)](https://github.com/)
 ### [Sprints](https://github.com/)
 
 # Projektdokumentation
