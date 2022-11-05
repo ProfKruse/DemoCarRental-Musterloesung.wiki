@@ -14,11 +14,11 @@
 ### [Testdaten](https://github.com/)
 
 # Vorgehensmodell (iterativ / agil)
-### [Phasen (Anforderungsanalyse, Entwurf, Implementierung, Tests, Betrieb)](https://github.com/)
-### [Scrum-Rollen](https://github.com/)
+### [Phasen](https://github.com/)
+### [Rollen](https://github.com/)
 ### [Product-Backlog](https://github.com/)
 ### [Sprintplanung (Anzahl, Sprint-Backlog)](https://github.com/)
-### [Sprints (Daily Scrum, Produktinkrement, Sprint-Review, Retrospektive)](https://github.com/)
+### [Sprints](https://github.com/)
 
 # Projektdokumentation
 
