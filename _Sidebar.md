@@ -13,7 +13,7 @@
 ### [Risikoreporting](https://github.com/)
 ### [Testdaten](https://github.com/)
 
-# Vorgehensmodell (iterativ / agil)
+# Vorgehensmodell
 ### [Phasen](https://github.com/)
 ### [Rollen](https://github.com/)
 ### [Product-Backlog](https://github.com/)
